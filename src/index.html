@@ -1,73 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./styles/stylesheet.css">
-    <!--script>src="https://cdn.tailwindcss.com"</script>»-->
+    <title>Überlebende des Weltuntergangs 2023</title>
+    <!-- Tailwind CDN für schnelles Testen -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <!-- Header -->
-  <header class="site-header">
+<body class="font-sans m-0 p-0">
+
+  <!-- Header -->
+  <header class="bg-gray-200 text-center p-5">
     <h1>Überlebende des Weltuntergangs 2023</h1>
   </header>
 
   <!-- Hauptbereich mit Sidebar und Content -->
-  <div class="container">
+  <div class="flex min-h-[80vh]">
+
     <!-- Sidebar -->
-    <aside class="sidebar">
-      <nav class="sidebar-nav">
-        <ul>
-          <li><a href="#">Startseite</a></li>
-          <li><a href="#">Über uns</a></li>
-          <li><a href="#">Leistungen</a></li>
-          <li><a href="#">Kontakt</a></li>
+    <aside class="w-52 bg-gray-300 p-5">
+      <nav>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-gray-800 no-underline">Startseite</a></li>
+          <li><a href="#" class="text-gray-800 no-underline">Über uns</a></li>
+          <li><a href="#" class="text-gray-800 no-underline">Leistungen</a></li>
+          <li><a href="#" class="text-gray-800 no-underline">Kontakt</a></li>
         </ul>
       </nav>
     </aside>
 
     <!-- Hauptinhalt -->
-    <main class="main-content">
-        <!-- 3 Spalten -->
-        <div class="columns">
-          <div class="column">
-            <h3>Firstname</h3>
-            <p>Bianca</p>
-          </div>
-          <div class="column">
-            <h3>Lastname</h3>
-            <p>Cruz</p>
-          </div>
-          <div class="column">
-            <h3>Age</h3>
-            <p>24</p>
-          </div>
+    <main class="flex-1 p-5">
+
+      <!-- 3 Spalten -->
+      <div class="flex gap-5 mb-10">
+        <div class="flex-1 bg-gray-300 p-5 text-center rounded">
+          <h3>Firstname</h3>
+          <p>Bianca</p>
         </div>
-      
-        <!-- 3 Artikel untereinander -->
-        <section class="articles">
-          <article>
-            <h2>Foto</h2>
-            <img src="./images/Designer (20).jpeg" alt="Frau über zerstörter Stadt" class="section-img">
-          </article>
-      
-          <article>
-            <h2>Arbeit</h2>
-            <p>Zurzeit keine, da Stadt zerstört.</p>
-          </article>
-      
-          <article>
-            <h2>Zukunftsaussichten</h2>
-            <img src="./images/Sarg.jpg" alt="Farbiges Sarg-Icon" class="section1-img">
-          </article>
-        </section>
-      </main>
+        <div class="flex-1 bg-gray-300 p-5 text-center rounded">
+          <h3>Lastname</h3>
+          <p>Cruz</p>
+        </div>
+        <div class="flex-1 bg-gray-300 p-5 text-center rounded">
+          <h3>Age</h3>
+          <p>24</p>
+        </div>
+      </div>
+
+      <!-- 3 Artikel untereinander -->
+      <section class="space-y-5">
+        <article class="bg-gray-100 p-5 rounded">
+          <h2>Foto</h2>
+          <img src="./images/Designer (20).jpeg" alt="Frau über zerstörter Stadt" class="w-[300px] rounded">
+        </article>
+
+        <article class="bg-gray-100 p-5 rounded">
+          <h2>Arbeit</h2>
+          <p>Zurzeit keine, da Stadt zerstört.</p>
+        </article>
+
+        <article class="bg-gray-100 p-5 rounded">
+          <h2>Zukunftsaussichten</h2>
+          <img src="./images/Sarg.jpg" alt="Farbiges Sarg-Icon" class="w-[150px] rounded">
+        </article>
+      </section>
+
+    </main>
   </div>
 
   <!-- Footer -->
-  <footer class="site-footer">
+  <footer class="bg-gray-200 text-center p-5">
     <p>&copy; Copyright 2026 Marianne Karin Stieber</p>
   </footer>
+
 </body>
 </html>
